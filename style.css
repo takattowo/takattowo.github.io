@@ -380,16 +380,8 @@ p  { margin: 0.5em 0; }
 .links li:last-child, .cert-list li:last-child { border-bottom: none; }
 
 .hero { padding: 2.5rem 0 2rem; }
-.hero-eyebrow {
-  margin: 0;
-  color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
 .hero-title {
-  margin: 0.4rem 0 0.6rem;
+  margin: 0 0 0.6rem;
   font-size: clamp(2.2rem, 6vw, 3.4rem);
   line-height: 1.1;
 }
