@@ -1,17 +1,18 @@
 <!doctype html>
-<html lang="en" style="background-color:#f8f3e0">
+<html lang="en" style="background-color:#faf9f5">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="darkreader-lock">
-  <script>(function(){var m=localStorage['getItem']('theme')==='dark';if(m)document['documentElement']['setAttribute']('data-theme','dark');document['documentElement']['style']['backgroundColor']=m?'#2a2a30':'#f8f3e0';}());</script>
+  <script>(function(){var Q=localStorage['getItem']('theme')==='dark';if(Q)document['documentElement']['setAttribute']('data-theme','dark');document['documentElement']['style']['backgroundColor']=Q?'#141413':'#faf9f5';}());</script>
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
   <title>takattowo / blog</title>
   <meta name="description" content="Blog about my random stuffs">
@@ -49,8 +50,12 @@
       </button>
     </div>
   </header>
-  <main class="container">
-    <h1 class="seo-only">All posts</h1>
+  <main class="container wide">
+    <section class="hero">
+      <p class="hero-eyebrow">takattowo / blog</p>
+      <h1 class="hero-title">Random stuffs, written down.</h1>
+      <p class="hero-sub">Notes on whatever I am building, learning, or ranting about lately.</p>
+    </section>
     <ul class="post-list">
       <li class="post-item">
         <a class="post-title" href="/blog/my-feed-is-90-ai-garbage-now">My feed is 90% AI garbage now</a>
