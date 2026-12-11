@@ -6,6 +6,7 @@
 
   var pf = null;
   var debounceId = null;
+  var seq = 0;
 
   function loadPagefind() {
     if (pf) return Promise.resolve(pf);
@@ -34,6 +35,15 @@
 
   function show() { results.classList.add('is-open'); }
   function hide() { results.classList.remove('is-open'); }
+
+  function setStatus(msg, extraClass) {
+    clear(results);
+    var el = document.createElement('div');
+    el.className = 'search-empty' + (extraClass ? ' ' + extraClass : '');
+    el.textContent = msg;
+    results.appendChild(el);
+    show();
+  }
 
   function renderResults(items) {
     clear(results);
@@ -64,23 +74,24 @@
   }
 
   function runSearch(q) {
+    var id = ++seq;
     if (!q || q.length < 2) { hide(); return; }
+    setStatus('Searching…', 'search-loading');
     loadPagefind().then(function (lib) {
       return lib.search(q);
     }).then(function (res) {
       return Promise.all(res.results.slice(0, 8).map(function (r) { return r.data(); }));
-    }).then(renderResults).catch(function () {
-      clear(results);
-      var err = document.createElement('div');
-      err.className = 'search-empty';
-      err.textContent = 'Search unavailable';
-      results.appendChild(err);
-      show();
+    }).then(function (items) {
+      if (id === seq) renderResults(items); // drop results of an older query
+    }).catch(function () {
+      if (id === seq) setStatus('Search unavailable');
     });
   }
 
   input.addEventListener('input', function () {
     clearTimeout(debounceId);
+    if (input.value.trim().length >= 2) setStatus('Searching…', 'search-loading');
+    else { seq++; hide(); }
     debounceId = setTimeout(function () { runSearch(input.value.trim()); }, 180);
   });
 
