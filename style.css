@@ -827,7 +827,10 @@ p  { margin: 0.5em 0; }
 @media (max-width: 560px) {
   /* no width animation: leaving the fixed overlay would animate ~360px -> 32px inside the header and wrap it */
   .search-input { transition: border-color 0.2s ease; }
-  .header-search:hover .search-input {
+  /* keep the icon's slot while the input floats as an overlay, so the header doesn't reflow on open/close */
+  .header-search { width: 32px; height: 32px; flex-shrink: 0; }
+  /* touch leaves :hover stuck after tapping the overlay; never widen in place */
+  .header-search:not(:focus-within):not(.is-closing) .search-input {
     width: 32px;
     padding-left: 1.0rem;
   }
