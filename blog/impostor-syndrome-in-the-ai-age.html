@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="darkreader-lock">
-  <script>(function(){var U=localStorage['getItem']('theme')==='dark';if(U)document['documentElement']['setAttribute']('data-theme','dark');document['documentElement']['style']['backgroundColor']=U?'#141413':'#faf9f5';}());</script>
+  <script>(function(){var Y=localStorage['getItem']('theme')==='dark';if(Y)document['documentElement']['setAttribute']('data-theme','dark');document['documentElement']['style']['backgroundColor']=Y?'#141413':'#faf9f5';}());</script>
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="shortcut icon" href="/favicon.ico">
@@ -26,14 +26,14 @@
   <meta property="og:image" content="https://takattowo.io.vn/assets/avatar.png">
   <meta property="article:author" content="Anh Duy Tran">
   <meta property="article:published_time" content="2026-03-24">
-  <meta property="article:modified_time" content="2026-11-14T19:01:27+07:00">
+  <meta property="article:modified_time" content="2026-12-19T01:59:32+07:00">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Impostor syndrome in the AI age">
   <meta name="twitter:description" content="AI made impostor syndrome weird: is my work even mine? A dev's take on cognitive debt, vibe coders, and staying sharp while using AI.">
   <meta name="twitter:image" content="https://takattowo.io.vn/assets/avatar.png">
   <meta name="twitter:site" content="@takattowo">
   <meta name="twitter:creator" content="@takattowo">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://takattowo.io.vn/blog/impostor-syndrome-in-the-ai-age"},"headline":"Impostor syndrome in the AI age","description":"AI made impostor syndrome weird: is my work even mine? A dev's take on cognitive debt, vibe coders, and staying sharp while using AI.","image":"https://takattowo.io.vn/assets/avatar.png","datePublished":"2026-03-24","dateModified":"2026-11-14T19:01:27+07:00","author":{"@type":"Person","name":"Anh Duy Tran","url":"https://github.com/takattowo"},"publisher":{"@type":"Organization","name":"takattowo","logo":{"@type":"ImageObject","url":"https://takattowo.io.vn/assets/avatar.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://takattowo.io.vn/blog/impostor-syndrome-in-the-ai-age"},"headline":"Impostor syndrome in the AI age","description":"AI made impostor syndrome weird: is my work even mine? A dev's take on cognitive debt, vibe coders, and staying sharp while using AI.","image":"https://takattowo.io.vn/assets/avatar.png","datePublished":"2026-03-24","dateModified":"2026-12-19T01:59:32+07:00","author":{"@type":"Person","name":"Anh Duy Tran","url":"https://github.com/takattowo"},"publisher":{"@type":"Organization","name":"takattowo","logo":{"@type":"ImageObject","url":"https://takattowo.io.vn/assets/avatar.png"}}}</script>
 </head>
 <body>
   <header class="site-header">
@@ -73,74 +73,85 @@
       <h1>Impostor syndrome in the AI age</h1>
       <p class="meta">
         <time datetime="2026-03-24">2026-03-24</time>
-        <span class="revision-badge">12 revisions</span>
+        <span class="revision-badge">13 revisions</span>
       </p>
-      <p>The other day I shipped something I was actually proud of. It solved a real problem, the code was clean, the writeup was tight. About an hour later I caught myself thinking, &quot;yeah, but how much of that was me?&quot; Not in a humble-brag way. More like a quiet, slightly cold question.</p>
-<p>I&#39;d used AI at three or four points along the way. Nothing crazy. A draft of a function, a reworded paragraph, a sanity check on an edge case. The work was still mine. I made the calls. But the question stuck around anyway. If I needed the assistant to get there, do I get to call it mine?</p>
-<p>It&#39;s a new kind of impostor syndrome, and I don&#39;t think the usual advice really covers it. So I want to write about what it is, what the research says, and what I&#39;ve started doing to keep my head on straight.</p>
-<p>Quick disclosure: yes, I used AI on this post, mostly for rewording and grammar. The ideas, the research, and the opinions are mine.</p>
-<hr>
-<h2>The classic version, and what AI changed</h2>
-<p>Impostor syndrome in tech was bad way before AI showed up. I&#39;ve had it for years, and I&#39;d bet more than half the people I work with feel it too. They just don&#39;t say it. The smarter the team, the less anyone talks about it. It&#39;s not hard to see why. Frameworks come and go, languages rise and fall, &quot;best practice&quot; gets rewritten every couple of years, and keeping up basically means always being a little behind. That alone is enough to make most of us feel underqualified for jobs we already have.</p>
-<p>Then AI came along and changed the whole flavor of it.</p>
-<p>The old version was &quot;everyone here knows more than me.&quot; The new version is &quot;the AI knows more than me, so what am I even getting paid for?&quot; Weirdly, I see it more in senior people than juniors. The people using these tools the most are often the ones asking the toughest version of that question. When things come too easy, when the model drafts the insight, suggests the angle, writes the function, you start feeling like the credit isn&#39;t really yours. You&#39;re not scared of being exposed as bad at your job. You just can&#39;t tell where your part ends and the tool&#39;s part starts.</p>
-<p>That&#39;s what hit me. The old impostor syndrome was about confidence. The new one is about identity.</p>
-<hr>
-<h2>The cognitive debt that makes it worse</h2>
-<p>This part&#39;s harder to talk about, because it goes both ways.</p>
-<p>For people like me, AI slowly eats away at the skill. The more I trust it, the less engaged I am. I get the output now, the skill behind it fades in the background, and I pay for it later, when the tool spits out something subtly wrong and I&#39;ve lost the instinct to catch it. That&#39;s the &quot;cognitive debt&quot; people keep talking about, and it&#39;s real. I&#39;ve felt it.</p>
-<p>But there&#39;s a second effect I care about more, and I don&#39;t hear many people say it out loud. AI doesn&#39;t just wear down skill in people who had it. It also makes a whole other group of people crazy confident. Dangerously confident, in a way that wasn&#39;t really possible five years ago.</p>
-<p>Take freelancing. Before AI, if someone posted a job that needed real engineering, the market kind of sorted itself out. Most people would read the spec, realize it was over their head, and move on. The ones who bid were usually decent. If you were serious and going after the hard jobs, you didn&#39;t have much competition. Hard jobs went to people who could actually do them. It made sense.</p>
-<p>Now look at any freelance site. Someone who&#39;s never written a line of code is bidding on that same job, ChatGPT open in another tab. They fully believe AI will carry them. And the worst part? A lot of the time it does. They ship something. It compiles. It looks like what the client asked for. The client accepts it, pays, and moves on, with no idea the person they hired couldn&#39;t explain a single line of it. The freelancer takes the money and bids on the next one.</p>
-<p>The cognitive debt story misses this. It assumes you had the skill to begin with. A lot of these people never did, and now they don&#39;t need it to compete. They&#39;re not in debt. They&#39;re running on borrowed skill they never earned, and the market can&#39;t tell fast enough to punish them.</p>
-<p>Once that&#39;s normal, the ethics slide right along with it. Nobody&#39;s asking if the code is any good. Is it secure? Will it hold up under load? Are the edge cases handled? Can the next engineer even read it? Nope. It&#39;s all speed and volume. How fast did you ship, how many features, how many clients this month. Quality became someone else&#39;s problem. Usually the next engineer stuck maintaining it, or the customer who eventually hits the edge case nobody tested.</p>
-<p>So my impostor feeling isn&#39;t totally irrational, but it&#39;s not the full picture either. Some of it is real cognitive debt, my skill doing less of the work. Some of it is noise from a market that&#39;s stopped rewarding the thing I&#39;m trying to protect. Both are happening at once. The first one I can fix. The second one I just have to tune out.</p>
-<hr>
-<h2>Two versions I keep catching in myself</h2>
-<p>Once I started paying attention, I noticed this AI-era impostor syndrome shows up in two different ways. They feel similar, but they come from different places and need different fixes.</p>
-<p><strong>Version one: &quot;I didn&#39;t earn this.&quot;</strong> The work came together faster and cleaner than it should have, AI helped at the key moments, and now you can&#39;t shake the feeling you were the delivery guy, not the author. This is mostly what Talkspace and Psychology Today write about. It&#39;s a credit problem.</p>
-<p><strong>Version two: &quot;AI is just better than me.&quot;</strong> This one stings more. You watch the model write a function in eight seconds that would&#39;ve taken you forty minutes. You read its draft and it&#39;s cleaner than yours. You start wondering why anyone would pay for the slow version. This is a comparison problem, and it gets worse the more you stare at finished AI output without ever seeing it fail.</p>
-<p>I think version one mostly goes away once you look at it differently. Version two can be fixed too, but only by changing what you&#39;re comparing yourself to.</p>
-<hr>
-<h2>The thing almost nobody mentions</h2>
-<p>There&#39;s one bit of context that gets left out of most of these conversations, and it matters a lot.</p>
-<p>The AI output you see is the polished version. You didn&#39;t see the seven prompts that got thrown out. You didn&#39;t see the three times the model made up a function that doesn&#39;t exist. You didn&#39;t see the moment someone realized it had invented a regulation, went along with it, and almost shipped it (<a href="https://cybersecfill.com/ai-hallucinations-and-the-rise-of-promptstitution/" target="_blank" rel="noopener noreferrer">CybersecFill on AI hallucinations</a>). You also didn&#39;t see the Duke University finding that people who use AI get judged as less competent by coworkers, which is why so many people use it in secret (<a href="https://www.axios.com/2025/05/29/secret-chatgpt-workplace" target="_blank" rel="noopener noreferrer">Axios on secret AI use</a>).</p>
-<p>When you compare yourself to &quot;what AI can do,&quot; you&#39;re comparing yourself to a highlight reel picked by a human who knew which output to keep. That human is still doing the judgment part. The judgment is the actual product. The model&#39;s just the typewriter.</p>
-<p>That helps me whenever I start spiraling. The model&#39;s fast at coming up with options. I&#39;m the one deciding which one&#39;s right. Both are real work, just different work.</p>
-<p>And once that clicks, most of the guilt about &quot;using AI for everything&quot; goes away. Let it draft. Let it refactor. Let it research. Let it write the first pass of your unit tests. The guilt says the more you hand off, the less of the work is yours. I think it&#39;s closer to the opposite. The more easy stuff you hand off, the more time you get for the judgment stuff only you can do. Which is what you were getting paid for in the first place.</p>
-<hr>
-<h2>The flip side: confident strangers selling courses</h2>
-<p>One more thing, because this is what finally made me chill out about my own impostor feelings.</p>
-<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/b1b7a5f6-0028-4caf-8b8e-31bbec89813b" />
-<p align="center"><i>(Image was generated by Gemini)</i></p><p>While I&#39;m sitting here wondering if my work is really mine, the internet has grown a whole crowd of people doing the exact opposite. They used AI to ship something that looks like it works, usually through &quot;vibe coding,&quot; a term Andrej Karpathy popularized in early 2025 for building software with an AI assistant without necessarily understanding the code it writes (<a href="https://news.harvard.edu/gazette/story/2026/04/vibe-coding-may-offer-insight-into-our-ai-future/" target="_blank" rel="noopener noreferrer">Harvard Gazette</a>). The product runs. The screenshot looks great. And pretty much overnight, the person who shipped it is acting like a senior engineer, a startup founder, and a course instructor all at once.</p>
-<p>You can see the loop on any feed. Ship a demo. Post a thread. Launch a course. Sell it to the next person, who does the same thing and sells their course to the person after them. Woke Waves has a writeup on this, and one line nails it: &quot;this person is selling the absence of friction as proof&quot; (<a href="https://www.wokewaves.com/posts/vibe-coded-side-hustle-scam-signals" target="_blank" rel="noopener noreferrer">Woke Waves</a>). If someone&#39;s whole pitch is that there are no hard choices left, no real testing needed, and human skill doesn&#39;t matter anymore, that&#39;s your red flag.</p>
-<p>There&#39;s a less polite name for this: the Dunning-Kruger effect of vibe coding. Christian Heilmann&#39;s &quot;AI is Dunning-Kruger as a Service&quot; is worth reading in full, but the short version is that AI makes it really easy to overestimate how well you can judge its output, because the output sounds confident even when it&#39;s wrong (<a href="https://christianheilmann.com/2025/10/30/ai-is-dunning-kruger-as-a-service/" target="_blank" rel="noopener noreferrer">Heilmann</a>, <a href="https://medium.com/@yaron.genad/the-dunning-kruger-effect-of-vibe-coding-c1db1941393d" target="_blank" rel="noopener noreferrer">Genad on Medium</a>). The people who should be the least sure are now the most sure.</p>
-<p>I find that funny, and also kind of useful. Funny, because a lot of the loudest people in my feed right now wouldn&#39;t pass a basic code review. Useful, because it shows me where my impostor feeling actually comes from. Not from people who know more than me. From comparing myself to a marketing feed made by people who often know less.</p>
-<p>And yeah, AI really is that good. It can build almost anything you can describe, as long as you&#39;ve got the idea. That doesn&#39;t make you worthless, even if it feels that way sometimes. The real trap is that it makes the gap between &quot;I have an idea&quot; and &quot;I have something worth charging for&quot; look like it&#39;s gone. It&#39;s not gone. It just moved. It&#39;s sitting in the boring middle now, the parts vibe coders skip. Testing. Edge cases. Security. Customer support. Knowing why the code works so you can fix it when it breaks. The grift only works until someone asks for that part. And eventually, someone does.</p>
-<p>So when I start feeling like a fraud, I think about those people. If they can post with that much confidence on that little foundation, I can probably post with a bit more confidence on actual ground.</p>
-<hr>
-<h2>What I&#39;m doing about it</h2>
-<p>This is the part I changed my mind on the most while writing this. The answer isn&#39;t &quot;stop using AI.&quot; It&#39;s &quot;use it everywhere, let it do everything it&#39;s good at, and use the time you get back to actually get better.&quot; I want to be clear about that, because the rest of this post might sound cautious. It&#39;s not. Use the tool. Boilerplate, docs, research, first drafts, refactors, that regex you can&#39;t be bothered to write. The point isn&#39;t to do less with AI. When AI handles the easy 80 percent, you put the 20 percent you saved into the stuff that actually compounds.</p>
-<p>The cognitive debt the Microsoft researchers wrote about doesn&#39;t come from using the tool. It comes from using it a certain way, the frictionless way, where you accept the output before you understand it. So I split it into <em>scope</em> and <em>autonomy</em>. Scope: go wide, let AI touch everything. Autonomy: keep it tight, stay in the loop on anything going out with my name on it. Here are a few habits I&#39;ve built around that.</p>
-<p><strong>One. I turned off auto-approve.</strong> I know, I know. Everyone else is busy building multi-agent swarms, planner agents calling executor agents calling critic agents, all chatting in a Slack channel I&#39;m not even in. And I&#39;m over here doing it caveman style. One agent. One diff at a time. Reading every line before it goes in.</p>
-<p>It&#39;s not that the fancy setups don&#39;t work. For the right problem, they&#39;re great. My reason is selfish: every layer of automation between me and the actual change is one more place I stop learning. If one agent writes the code, another reviews it, and a third merges it, I&#39;m not really part of it anymore. I&#39;m a spectator with a job title. The friction isn&#39;t a bug. It&#39;s where I notice what the model got wrong, where my taste disagrees with it, and where my understanding of the system is weaker than I thought. If the agent had just merged it, I&#39;d have learned nothing and shipped something I only half get. Caveman speed, better output. I&#39;ll take that trade.</p>
-<p><strong>Two. I use AI to study faster, not to skip studying.</strong> In my free time I&#39;m working on certs. Right now it&#39;s Microsoft AI-103 and AI-301, plus the new Claude Certified Architect track. AI is the best study buddy I&#39;ve ever had. It explains something, re-explains it the way I asked, quizzes me, and catches the gaps in my answers. The goal isn&#39;t to get through the material faster. It&#39;s to understand it better than I would by just reading.</p>
-<p><strong>Three. I&#39;m learning AI properly, not just vibing.</strong> I don&#39;t want to be one of those people from the last section who can ship a demo but can&#39;t explain it. I&#39;m digging into how it actually works. How agents are wired up. Where things break. How retrieval, tools, evals, guardrails, and prompts all fit together. Again, selfish reason: if I understand the system, I get to steer it. If I only skim the surface, I&#39;m one model update away from being replaceable.</p>
-<p><strong>Four. I keep a private log of decisions, not outputs.</strong> Not &quot;what I shipped,&quot; but &quot;what I decided and why.&quot; The output was often a joint effort with the AI. The decisions were mine. When the impostor feeling kicks in, that log is the best proof I have that the AI didn&#39;t do the work.</p>
-<p><strong>Five. I watch it fail.</strong> I make a point of looking at where AI gets things wrong. Made-up APIs. Confidently wrong math. Code that compiles but doesn&#39;t do what you asked. This is the fix for version two from earlier, the &quot;AI is just better than me&quot; one. Stop comparing yourself to the polished output. Compare yourself to everything it produces, broken stuff included. The model isn&#39;t better than me. It&#39;s faster at confidently giving answers, some of them wrong, and the gap between those two things is exactly where my job is.</p>
-<p>Get better every day, with the AI, not in spite of it. Vibe coders are optimizing for the next demo. I&#39;m optimizing for the next five years.</p>
-<hr>
-<h2>A quick word for people not in the room yet</h2>
-<p>There&#39;s one group I want to call out, because the research says they&#39;ve got it worst.</p>
-<p>Stanford employment data shows software developer employment for 22 to 25 year olds dropped almost 20 percent between 2022 and 2025, while AI coding tools took off (<a href="https://www.technologyreview.com/2025/12/15/1128352/rise-of-ai-coding-developers-2026/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a>). Juniors aren&#39;t just dealing with impostor syndrome. They&#39;re watching the bottom rung of the ladder get thinner, so every project they land is high stakes, and comparing themselves to senior output (often AI-assisted) feels even more unfair.</p>
-<p>If you&#39;re early in your career and reading this, that impostor feeling isn&#39;t a personal failure. It&#39;s just what this moment is like. The way out is the same as it&#39;s always been. Build judgment, build context, learn to tell good from bad. Turn off auto-approve. Read the diff. Earn the cert. The model can&#39;t do those parts for you, and they&#39;re the parts that&#39;ll still matter in five years.</p>
-<hr>
-<h2>Closing thought</h2>
-<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/902c2fa4-67fe-4462-96a5-4ae6c27e4f40" />
-<p align="center"><i>(Image was generated by Gemini)</i></p><p>The old impostor syndrome whispered, &quot;you&#39;re not as good as people think.&quot; The new one whispers, &quot;your good work belongs to the machine.&quot;</p>
-<p>I don&#39;t think either one&#39;s right, but the new one&#39;s harder to argue with, because the credit really is split now. The question isn&#39;t whether AI helped. It&#39;s whether the human did the part that mattered. Most days, if I&#39;m honest with myself, the answer is yes. The taste was mine. The decisions were mine. Knowing when to stop and ship was mine.</p>
-<p>That&#39;s the part the model doesn&#39;t do, and it&#39;s what I&#39;m getting paid for. The sooner I accept that, and the more I keep sharpening the stuff only I can do, the quieter that voice gets.</p>
-<p>Use the tool. Use it for everything you can. Just don&#39;t let it use you. Five years from now, I&#39;ll be made of the things I stayed engaged with, not the things I let slide. That&#39;s the whole post in one line.</p>
+      <h1>AI, Impostor Syndrome, and the Fear of Not Being Good Enough Anymore</h1>
+<p>The other day I shipped something I was proud of. It solved a real problem, the code was clean, and the docs were in good shape.</p>
+<p>About an hour later, a thought crossed my mind: <em>how much of this was actually me?</em></p>
+<p>I wasn&#39;t asking whether the work was good. I was asking whether I deserved the credit.</p>
+<p>I&#39;d used AI along the way: help with a function, some wording suggestions, a second opinion on an edge case. Nothing unusual. I still made the decisions, reviewed the output, and owned what I shipped. But the question stuck: if AI helped me get there, can I still say I did the work?</p>
+<p>I doubt I&#39;m the only developer feeling this. It seems like a new version of impostor syndrome, one that has grown as AI tools have become part of daily work.</p>
+<h2>The old impostor syndrome has a new competitor</h2>
+<p>Impostor syndrome has been part of tech for a long time. There&#39;s always a new framework, a new language, or a best practice that replaces the one we were told to follow a few years ago. No matter how experienced you are, someone always seems to know more.</p>
+<p>AI adds another layer. The old thought was:</p>
+<blockquote>
+<p>Everyone around me seems smarter and more experienced.</p>
+</blockquote>
+<p>The new one is:</p>
+<blockquote>
+<p>If AI can do this faster, and sometimes better, what value am I bringing?</p>
+</blockquote>
+<p>I notice this most in experienced developers. They&#39;ve spent years learning how systems work and building engineering instincts, and they&#39;re also the ones using AI the most and seeing how much it can do. When a model produces in seconds what would have taken you an hour, it&#39;s hard not to compare.</p>
+<p>You don&#39;t necessarily think you&#39;re bad at your job. You start questioning what your job <em>is</em> when a machine handles more of it. The old impostor syndrome was about confidence. This one is also about professional identity.</p>
+<h2>The problem with letting AI do too much</h2>
+<p>There&#39;s an idea I&#39;ve been paying attention to called <em>cognitive debt</em>: if we keep letting AI do the thinking, we slowly lose the skills that come from doing it ourselves.</p>
+<p>I&#39;ve seen it in my own work. It&#39;s tempting to accept an answer because it looks reasonable and the code compiles. But understanding why something works is different from getting it to work. That gap matters when you hit an unexpected edge case, a performance issue, or a security hole. If I don&#39;t understand the solution, I&#39;ll struggle to find what&#39;s wrong.</p>
+<p>There&#39;s another side to this. AI also makes it easier for less experienced people to take on work they don&#39;t fully understand.</p>
+<p>Take freelance development. A few years ago, taking on a complex project meant you needed enough knowledge to estimate it, understand the requirements, and deliver something usable. Today, someone with little programming experience can generate an app with AI, build a working demo, and submit something convincing. Sometimes it works out. Often it doesn&#39;t, because a demo and a production-ready application are very different things.</p>
+<p>A screenshot doesn&#39;t answer questions like:</p>
+<ul>
+<li>Is it secure?</li>
+<li>What happens when something unexpected occurs?</li>
+<li>Will it handle real users and real traffic?</li>
+<li>Are the edge cases covered?</li>
+<li>Can someone else maintain the code?</li>
+<li>Does the person delivering it understand how it works?</li>
+</ul>
+<p>Beginners using AI isn&#39;t the problem. Everyone should have tools that help them learn and build. The problem is confusing the ability to <em>generate</em> software with the ability to <em>engineer and maintain</em> it.</p>
+<p>That leaves me with a strange contradiction. I&#39;m questioning whether I deserve credit for work AI helped with, while others are growing more confident in work they may not understand. Confidence and competence aren&#39;t the same thing.</p>
+<h2>Two kinds of AI-related impostor syndrome</h2>
+<p>I think two different feelings sit under the same name.</p>
+<h3>1. &quot;I didn&#39;t really earn this&quot;</h3>
+<p>AI helps you produce something faster or better than expected, and you wonder how much of it belongs to you. You delivered the work, but you don&#39;t feel like you created it. This is mostly about ownership and credit.</p>
+<h3>2. &quot;AI is simply better than me&quot;</h3>
+<p>This one is harder. AI writes a function in seconds. It explains an architecture decision well. Sometimes its first draft is cleaner than something you spent much longer on. You start to wonder why anyone needs your slower, more expensive approach.</p>
+<p>But the comparison is unfair. You&#39;re comparing your whole process, including mistakes, debugging, research, and uncertainty, against a finished output that&#39;s already been picked as the answer.</p>
+<h2>We&#39;re comparing ourselves to the wrong thing</h2>
+<p>We usually see the final AI answer, not the attempts behind it: the wrong suggestions, the invented APIs, the missing assumptions, the rounds of correction. AI also states false information with full confidence.</p>
+<p>There&#39;s a workplace angle too. Reporting has shown that some employees hide their AI use because they worry colleagues will think less of their skills (<a href="LINK">Axios</a>).</p>
+<p>We&#39;re judging ourselves against AI output without counting the human decisions behind it. Someone still has to decide what to ask, what context matters, which answer makes sense, and what&#39;s safe to put into production. AI can offer several solutions. That doesn&#39;t make any of them correct.</p>
+<p>That&#39;s where I got more comfortable using AI. I don&#39;t need to write every line to prove I&#39;m capable. I need to understand the result, know why I&#39;m using it, and own the decisions.</p>
+<h2>The other extreme: confidence without understanding</h2>
+<p>While some experienced developers doubt themselves, another group is fully confident building software with AI: the rise of <em>vibe coding</em>.</p>
+<p>Andrej Karpathy popularized the term in early 2025. It describes building software by directing AI without necessarily understanding every line it generates (<a href="LINK">Harvard Gazette</a>).</p>
+<p>Experimenting this way is fine, and it makes software development more accessible. But we&#39;ve started confusing a successful demo with a successful product. Someone builds an app, posts a screenshot, and presents themselves as an expert. Then they sell a course on it. Teaching people to use AI isn&#39;t the problem. Selling the idea that you no longer need to understand the technology is.</p>
+<p>Christian Heilmann wrote a piece called <a href="LINK">&quot;AI is Dunning-Kruger as a Service&quot;</a>. His point: AI can make people feel more capable than they are, because it gives convincing answers even when they&#39;re wrong.</p>
+<p>That fits software well. Getting an app to run is one thing. Designing, testing, securing, and maintaining it are separate responsibilities. AI made the first part much easier. It didn&#39;t remove the rest.</p>
+<p>I remind myself of this when I compare myself to what I see online. Not every impressive demo reflects deep knowledge. I don&#39;t need to compete with someone&#39;s social media. I need to focus on the quality of my own work.</p>
+<h2>What I&#39;m doing differently</h2>
+<p>I&#39;m not going to stop using AI or make my work harder just to prove I can do it alone. AI saves time, helps me explore unfamiliar topics, and handles repetitive work. I want to use it more, not less. But I&#39;ve changed <em>how</em> I use it.</p>
+<h3>1. I don&#39;t auto-approve what AI produces.</h3>
+<p>I review changes one step at a time. Multi-agent setups and automated review pipelines can be useful, but I don&#39;t want to lose touch with what goes into my projects. I want to read the code, understand the decisions, and question what looks off. It takes longer, and that&#39;s fine. Reviewing is also where I learn.</p>
+<h3>2. I use AI to learn, not just to get answers.</h3>
+<p>I&#39;m studying for certifications, including Microsoft&#39;s AI-103 and AI-301 and the Claude Certified Architect track. AI is one of my best study tools. It can explain a concept another way, give examples, quiz me, or challenge an answer I thought was right.</p>
+<p>I try not to use it to skip understanding. Getting an answer is easy. Explaining it without help is the real test.</p>
+<h3>3. I&#39;m learning how AI systems work underneath.</h3>
+<p>I don&#39;t want my AI knowledge to stop at prompting. I want to understand how agents work, how tools connect, how retrieval works, and where evaluation and guardrails fit. Tools will change. Engineering principles will stay useful.</p>
+<h3>4. I record decisions, not just deliverables.</h3>
+<p>Besides what I finished, I note <em>why</em>: which approach I chose, what trade-offs I weighed, what I rejected. AI may have helped with the implementation, but those decisions are my contribution. When I doubt whether I did the work, looking back at them puts things in perspective.</p>
+<h3>5. I watch for where AI gets it wrong.</h3>
+<p>I look for mistakes on purpose: wrong assumptions, invented APIs, flawed logic, code that runs but doesn&#39;t solve the real problem. Spotting a bad answer is as important as getting a good one. I don&#39;t want to be someone who can only work when AI is available.</p>
+<h2>A thought about junior developers</h2>
+<p>Experienced developers have years of knowledge and judgment to fall back on. Juniors are still building that foundation, and they&#39;re entering an industry where AI already does many tasks that used to be entry-level work.</p>
+<p>Stanford research has raised concerns about falling employment for younger software developers, and MIT Technology Review has discussed a possible link to AI adoption (<a href="LINK">MIT Technology Review</a>).</p>
+<p>So how do you gain experience when the work that used to build it is being automated?</p>
+<p>My advice: don&#39;t compete with AI at generating code. Focus on understanding what you build. Learn how applications work: databases, networking, security, testing, system design. Learn to debug instead of asking AI for a replacement. Use AI to speed up learning, but don&#39;t skip it.</p>
+<p>Those fundamentals are what let you tell when an AI solution is good, questionable, or simply wrong.</p>
+<h2>Closing thoughts</h2>
+<p>The old impostor syndrome made me wonder if I was as capable as other developers. The new one sometimes makes me wonder if my work is even mine.</p>
+<p>Neither question has a simple answer. AI iser. But generating code and engineering software aren&#39;t the same. Understanding the problem, making decisions, weighing trade-offs, reviewing the implementation, and owning what goes to production still matter. Those are the skills I want to keep building.</p>
+<p>I don&#39;t need to write every line to prove I&#39;m a good developer. I just need to make sure I&#39;m not outsourcing the thinking that makes me one.</p>
+<p>Use AI to work faster, learn more, and build things you couldn&#39;t before. Just keep growing alongside it. Five years from now, I don&#39;t want to find that AI made me more productive but left me with fewer skills than when I started.</p>
 
     </article>
       <section id="comments" class="comments"
