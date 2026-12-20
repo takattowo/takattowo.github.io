@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="darkreader-lock">
-  <script>(function(){var R=localStorage['getItem']('theme')==='dark';if(R)document['documentElement']['setAttribute']('data-theme','dark');document['documentElement']['style']['backgroundColor']=R?'#141413':'#faf9f5';}());</script>
+  <script>(function(){var G=localStorage['getItem']('theme')==='dark';if(G)document['documentElement']['setAttribute']('data-theme','dark');document['documentElement']['style']['backgroundColor']=G?'#141413':'#faf9f5';}());</script>
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="shortcut icon" href="/favicon.ico">
@@ -26,14 +26,14 @@
   <meta property="og:image" content="https://takattowo.io.vn/assets/avatar.png">
   <meta property="article:author" content="Anh Duy Tran">
   <meta property="article:published_time" content="2026-12-20">
-  <meta property="article:modified_time" content="2026-12-20T14:45:43+07:00">
+  <meta property="article:modified_time" content="2026-12-20T14:56:40+07:00">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Prompt engineering is dead-ish">
   <meta name="twitter:description" content="Is prompt engineering dead? I ran 30 AI agent tests to see what context can fill in and when a short spec makes the difference.">
   <meta name="twitter:image" content="https://takattowo.io.vn/assets/avatar.png">
   <meta name="twitter:site" content="@takattowo">
   <meta name="twitter:creator" content="@takattowo">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://takattowo.io.vn/blog/prompt-engineering-is-dead-ish"},"headline":"Prompt engineering is dead-ish","description":"Is prompt engineering dead? I ran 30 AI agent tests to see what context can fill in and when a short spec makes the difference.","image":"https://takattowo.io.vn/assets/avatar.png","datePublished":"2026-12-20","dateModified":"2026-12-20T14:45:43+07:00","author":{"@type":"Person","name":"Anh Duy Tran","url":"https://github.com/takattowo"},"publisher":{"@type":"Organization","name":"takattowo","logo":{"@type":"ImageObject","url":"https://takattowo.io.vn/assets/avatar.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://takattowo.io.vn/blog/prompt-engineering-is-dead-ish"},"headline":"Prompt engineering is dead-ish","description":"Is prompt engineering dead? I ran 30 AI agent tests to see what context can fill in and when a short spec makes the difference.","image":"https://takattowo.io.vn/assets/avatar.png","datePublished":"2026-12-20","dateModified":"2026-12-20T14:56:40+07:00","author":{"@type":"Person","name":"Anh Duy Tran","url":"https://github.com/takattowo"},"publisher":{"@type":"Organization","name":"takattowo","logo":{"@type":"ImageObject","url":"https://takattowo.io.vn/assets/avatar.png"}}}</script>
 </head>
 <body>
   <header class="site-header">
@@ -73,12 +73,13 @@
       <h1>Prompt engineering is dead-ish</h1>
       <p class="meta">
         <time datetime="2026-12-20">2026-12-20</time>
+        <span class="revision-badge">2 revisions</span>
       </p>
-      <h1>I tried to prove prompt engineering is dead</h1>
-<p>I barely write prompts anymore. Last week I gave my AI agent about twenty words asking for a research project to dig into next. I didn&#39;t explain what I was working on or what kind of topic I wanted. It came back with ideas based on my side projects, a quick check for prior work, and a rough plan for its top pick.</p>
+      <p>I barely write prompts anymore. Last week I gave my AI agent about twenty words asking for a research project to dig into next. I didn&#39;t explain what I was working on or what kind of topic I wanted. It came back with ideas based on my side projects, a quick check for prior work, and a rough plan for its top pick.</p>
 <p>This had been happening often enough that, around 1 a.m. the next night, I told it prompt engineering was dead. I asked it to prove me right and not go easy on me.</p>
 <p>It pointed out that I&#39;d spent months tuning its instruction file, installing skills, and giving it things to remember. Of course my prompts looked short. It also brought up the topic I&#39;d rejected after it spent two and a half hours on it. Rude. Fair, though.</p>
 <p>So we ran two tests: six runs to pick a research topic and 24 to make small changes to a Python library.</p>
+<p>I ran both tests on one model. I wouldn&#39;t be surprised if a newer one gets more of this right from the same lazy prompts. I wanted to see what I could get away with now, not write rules for how to prompt forever.</p>
 <h2>What happened to the old prompt tricks?</h2>
 <p>I still think I was right about some of the tricks. In tests from Wharton, asking recent models to <a href="https://gail.wharton.upenn.edu/research-and-insights/tech-report-chain-of-thought/" target="_blank" rel="noopener noreferrer">think step by step</a> rarely helped. <a href="https://arxiv.org/abs/2508.00614" target="_blank" rel="noopener noreferrer">Tipping or threatening the model</a> didn&#39;t make a meaningful difference on the benchmarks, and calling it a <a href="https://arxiv.org/abs/2512.05858" target="_blank" rel="noopener noreferrer">“world-class expert”</a> didn&#39;t make its answers more accurate.</p>
 <p>That doesn&#39;t mean wording is irrelevant. In <a href="https://arxiv.org/abs/2603.13285" target="_blank" rel="noopener noreferrer">one 2026 benchmark</a>, rephrasing a prompt without changing its meaning accounted for up to half of the variation in model scores.</p>
@@ -94,7 +95,7 @@
 <p>I&#39;d already turned down the line wobble idea about an hour earlier. It showed up in every answer anyway, twice as the top pick. I hadn&#39;t saved that “no” anywhere.</p>
 <p>The other surprise was that the runs with my instructions were worse about checking their claims. All three called their top idea new without searching. One said “no existing paper covers it” after doing zero searches. The stripped-down runs each searched the web and said it was only a quick check. My guess is that a line in my instruction file, telling the agent to answer non-coding questions directly and briefly, nudged it to skip the search. I didn&#39;t test that separately.</p>
 <p>None of the six runs asked what I wanted to dig into. When the agent shuffled the six top picks and showed them to me without labels, I didn&#39;t want to write about any of them. I wanted something about dev and coding. A few ideas fit further down the lists, but none made it to the top, including in the original answer.</p>
-<p>I finally typed “about dev, coding.” Three words would have saved us a lot of time.</p>
+<p>I finally typed <code>about dev, coding</code>. Three words would have saved us a lot of time.</p>
 <p>The agent went 1 for 5 on its own predictions, by the way. It thought the stripped-down answers would be generic. They weren&#39;t.</p>
 <h2>Test 2: a vague coding task</h2>
 <p>Picking a topic is subjective. For the second test, my agent wrote a tiny Python library called <code>retrykit</code>. It had one function, <code>retry()</code>, plus seven tests, a README, and a changelog.</p>
@@ -125,17 +126,18 @@ Spec:
 <li>Three of four vague callback runs passed the attempt number and error but left out how long the next wait would be.</li>
 </ul>
 <p>The vague runs scored 18 out of 24 on intent with context and 20 out of 24 without it. I wouldn&#39;t read much into a two-point gap. What stood out was that I&#39;d never told the agent, anywhere, what <code>timeout=0</code> should do. There was nothing in memory for it to find.</p>
-<p>Every run followed the repo rules, even without <code>AGENTS.md</code>. Once I looked at the starter code, that made sense. It already raised <code>RetryError</code> for bad arguments. The clock functions literally said “Tests replace this.” The README had an options table, and the changelog had an empty Unreleased section. The agents had examples to copy. A <a href="https://arxiv.org/abs/2602.11988" target="_blank" rel="noopener noreferrer">2026 study of <code>AGENTS.md</code> files</a> found that context files didn&#39;t generally improve success rates and made runs cost over 20% more, though they can help with conventions the code doesn&#39;t show.</p>
+<p>Every run followed the repo rules, even without <code>AGENTS.md</code>. Once I looked at the starter code, that made sense. It already raised <code>RetryError</code> for bad arguments. The clock functions literally said “Tests replace this”. The README had an options table, and the changelog had an empty Unreleased section. The agents had examples to copy. A <a href="https://arxiv.org/abs/2602.11988" target="_blank" rel="noopener noreferrer">2026 study of <code>AGENTS.md</code> files</a> found that context files didn&#39;t generally improve success rates and made runs cost over 20% more, though they can help with conventions the code doesn&#39;t show.</p>
 <p>Nobody asked a question in this test either. A couple of vague runs did mention their assumptions afterward. One wrote:</p>
 <blockquote>
 <p>I took &quot;add backoff&quot; to mean each wait is <code>backoff</code> times the one before.</p>
 </blockquote>
 <p>By then the work was done. To be fair, my instructions tell the agent to pick the likeliest reading and keep going unless it&#39;s stuck, and these were background runs. But the stripped-down runs didn&#39;t have that instruction and still didn&#39;t ask. <a href="https://arxiv.org/abs/2502.13069" target="_blank" rel="noopener noreferrer">Other researchers have seen agents guess rather than ask</a>, too.</p>
 <h2>So was I right?</h2>
-<p>Half right. I&#39;m not going back to “you are an expert,” and I don&#39;t need to explain my side projects every time. The agent can find that stuff. It can also look at the code and see how the repo handles bad arguments.</p>
-<p>What it can&#39;t find is a decision I haven&#39;t shared. “Add a timeout” sounds clear until you have to decide what zero means. And no amount of memory was going to tell the agent I&#39;d just said no to line wobble if that conversation wasn&#39;t saved.</p>
-<p>I&#39;ll still type lazy prompts. I&#39;ll just add the line only I know. Sometimes it&#39;s “about dev, coding.” Sometimes it&#39;s “reject zero before calling the function.”</p>
-<p>I should probably reread my instruction file, too. I asked for brief answers. I didn&#39;t mean “skip checking whether it&#39;s true.”</p>
+<p>Half right. I&#39;m not going back to “you are an expert”, and I don&#39;t need to explain my side projects every time. The agent can find that stuff. It can also look at the code and see how the repo handles bad arguments.</p>
+<p>I don&#39;t know how long the coding results will hold up. A newer model might see “add backoff” and cap the wait on its own. It might even ask what I want <code>timeout=0</code> to do instead of picking an answer for me. If it does, that&#39;s one less thing I need to put in the prompt.</p>
+<p>But <code>about dev, coding</code> was easy enough to type. And if I already know I want zero rejected before the function runs, I might as well say so.</p>
+<p>I&#39;ll still type lazy prompts. I&#39;ll just add the detail when I&#39;d care if it guessed wrong.</p>
+<p>I should probably reread my instruction file, too. I asked for brief answers. I didn&#39;t mean “skip checking whether it&#39;s true”.</p>
 <h2>The fine print</h2>
 <ul>
 <li>Small sample: three runs per setup in the first test and six in the second. It&#39;s a pattern, not proof.</li>
